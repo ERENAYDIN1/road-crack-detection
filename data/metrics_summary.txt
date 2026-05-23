@@ -1,0 +1,36 @@
+Karma adaptive aug1000 — ozet
+  Toplam        : 1000
+  orig          : n=91  mean IoU=0.7663
+  augmented     : n=909   mean IoU=0.7739
+  TUM           : mean IoU=0.7732  mean F1=0.8707
+  En dusuk IoU  : 0.6804
+  En yuksek IoU : 0.9381
+  IoU bantlari:
+    0.90-1.001     39
+    0.80-0.900    300
+    0.70-0.800    526
+    0.60-0.700    135
+    0.50-0.600      0
+    0.40-0.500      0
+    0.00-0.400      0
+  Aug tipine gore (final secimde):
+    rot180_contrast_down     n=  27  mean IoU=0.8371
+    rot270_bright_down       n=  27  mean IoU=0.8341
+    hflip                    n=  26  mean IoU=0.8267
+    vflip                    n=  26  mean IoU=0.8263
+    crop_080                 n=  26  mean IoU=0.8134
+    crop_090                 n=  60  mean IoU=0.7858
+    rot180                   n=  62  mean IoU=0.7831
+    transpose                n=  62  mean IoU=0.7813
+    rot270                   n=  62  mean IoU=0.7810
+    rot90                    n=  63  mean IoU=0.7792
+    bright_down_075          n= 100  mean IoU=0.7745
+    contrast_down_075        n=  98  mean IoU=0.7702
+    orig                     n=  91  mean IoU=0.7663
+    crop_085                 n=  30  mean IoU=0.7592
+    gamma_085                n=  63  mean IoU=0.7443
+    gamma_070                n=  72  mean IoU=0.7432
+    blur_mild                n=  16  mean IoU=0.7342
+    bright_down_085          n=  32  mean IoU=0.7311
+    contrast_down_085        n=  28  mean IoU=0.7256
+    gamma_080                n=  29  mean IoU=0.7242

@@ -1,0 +1,11 @@
+{
+    "pipeline": {
+        "tophat_ksize": 15,
+        "threshold": "percentile",
+        "mask_binarize_thresh": 128,
+        "input_scale": 1.0
+    },
+    "save_stages_every": 25,
+    "param_study_samples": 5,
+    "success_f1_threshold": 0.40
+}

@@ -1,0 +1,21 @@
+# Dataset images — download links in README
+data/images/
+data/ground_truth/
+data/outputs/
+data/comparisons/
+data/results/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
